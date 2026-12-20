@@ -57,7 +57,7 @@ export const defaultWeddingConfig: WeddingConfig = {
         "year": "",
         "title": "Kỷ niệm mới",
         "description": "Ghi lại kỷ niệm đáng nhớ của hai chúng mình...",
-        "imageUrl": "/images/doi-6-581b5d2c.jpg"
+        "imageUrl": "/images/1797162122806-6663601161053474741-666360-594bc6eb.jpg"
       },
       {
         "id": "ls-1797252546631",
