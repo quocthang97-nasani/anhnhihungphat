@@ -214,8 +214,8 @@ export const defaultWeddingConfig: WeddingConfig = {
     "groom": {
       "enabled": true,
       "bankName": "MB BANK",
-      "accountNumber": "0865693402",
-      "accountHolder": "NGUYEN HUYNH ",
+      "accountNumber": "1055473290",
+      "accountHolder": "PHAM  VAN TUAN",
       "qrImageUrl": "/images/2aoborkmrezkatyhbisobdp0kfnzhr5dpcdrhf3a-72dfcccf.jpg"
     },
     "bride": {
