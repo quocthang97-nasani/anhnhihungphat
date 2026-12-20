@@ -173,7 +173,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "title": "Xác nhận tham dự",
     "description": "Vui lòng xác nhận tham dự để chúng mình chuẩn bị lễ cưới được thuận lợi và trọn vẹn nhất.",
     "infoCardTitle": "Thông Tin Chung Vui",
-    "photoUrl": "/images/1797162122808-6663601161053474741-666360-8edae333.jpg",
+    "photoUrl": "/images/1797162122808-6663601161053474741-666360-9e09383c.jpg",
     "photoCaption": "Rất hân hạnh được đón tiếp Quý khách",
     "formTitle": "Phiếu Phản Hồi Tham Dự",
     "buttonText": "Gửi xác nhận tham dự",
