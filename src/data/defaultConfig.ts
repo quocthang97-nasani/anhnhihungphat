@@ -43,7 +43,7 @@ export const defaultWeddingConfig: WeddingConfig = {
         "year": "",
         "title": "Mùa Chung Đôi",
         "description": "Cùng nhau chuẩn bị cho ngày trọng đại.",
-        "imageUrl": "/images/1797076349618-6321059199277782030-632105-df10e10f.jpg"
+        "imageUrl": "/images/1797162122732-6663601161053474741-666360-8d8855c0.jpg"
       },
       {
         "id": "ls-4",
