@@ -204,7 +204,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "bookTitle": "Sổ Lời Chúc Yêu Thương",
     "modalKicker": "Gửi trọn yêu thương",
     "modalTitle": "Sổ Lời Chúc Cưới",
-    "requireApproval": true
+    "requireApproval": false
   },
   "banking": {
     "enabled": true,
