@@ -102,21 +102,21 @@
     "events": [
       {
         "id": "1",
-        "time": "11:00 - 11:30",
+        "time": "10:30 ",
         "title": "Đón tiếp quan khách",
         "description": "Đón tiếp quan khách và chụp ảnh lưu niệm cùng cô dâu chú rể",
         "enabled": true
       },
       {
         "id": "2",
-        "time": "11:45",
+        "time": "10:45",
         "title": "Lễ thành hôn & Cắt bánh",
         "description": "Nghi thức thành hôn trang trọng, rót rượu giao bôi và chúc rượu hai họ",
         "enabled": true
       },
       {
         "id": "3",
-        "time": "12:00 - 13:30",
+        "time": "11:00",
         "title": "Khai tiệc mừng cưới",
         "description": "Thưởng thức tiệc mặn, giao lưu âm nhạc và lời cảm tạ từ tân lang tân nương",
         "enabled": true
