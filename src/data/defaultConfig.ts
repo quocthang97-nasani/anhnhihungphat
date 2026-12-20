@@ -26,7 +26,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   "hero": {
     "enabled": true,
     "toplineLabel": "SAVE THE DATE",
-    "ceremonyLabel": "Lễ đính hôn",
+    "ceremonyLabel": "Lễ Tân Hôn",
     "sealText": "囍",
     "blessingQuote": "Hạnh phúc không nằm ở nơi ta đến, mà ở từng bước ta sánh vai bên nhau trên suốt chặng đường.",
     "floralImageUrl": "/assets/floral-sprig-BhEAsx2y.png",
