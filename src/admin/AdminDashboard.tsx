@@ -5239,7 +5239,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       </button>
                     ) : (
                       <a
-                        href={`https://github.com/${storageStatus?.githubRepo || 'xlbotf01-dotcom/HUNGPHAT-ANHNHI'}/archive/refs/heads/main.zip`}
+                        href={`https://github.com/${storageStatus?.githubRepo || 'quocthang97-nasani/anhnhihungphat'}/archive/refs/heads/main.zip`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="px-4 py-2.5 bg-[#710001] hover:bg-[#8e1012] text-white text-xs font-bold rounded-lg shadow-sm transition-colors flex items-center gap-2"
@@ -5261,7 +5261,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       <span>Đồng bộ toàn bộ dữ liệu vào Source Code &amp; GitHub</span>
                     </h3>
                     <p className="text-xs text-neutral-500 mt-0.5">
-                      Kho mã nguồn: <span className="font-mono text-neutral-800 font-bold">xlbotf01-dotcom/HUNGPHAT-ANHNHI</span>
+                      Kho mã nguồn: <span className="font-mono text-neutral-800 font-bold">{storageStatus?.githubRepo || 'quocthang97-nasani/anhnhihungphat'}</span>
                     </p>
                   </div>
                 </div>
@@ -5319,7 +5319,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         type="password"
                         value={githubTokenInput}
                         onChange={(e) => setGithubTokenInput(e.target.value)}
-                        placeholder="ghp_... (để trống nếu đã cài biến môi trường GITHUB_TOKEN trên Vercel)"
+                        placeholder="github_pat_... hoặc ghp_... (để trống nếu đã cài biến môi trường GITHUB_TOKEN trên Vercel)"
                         className="flex-1 p-2.5 bg-neutral-50 border border-neutral-300 rounded text-xs font-mono"
                       />
                       <button

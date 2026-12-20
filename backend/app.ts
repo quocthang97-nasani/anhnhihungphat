@@ -299,12 +299,19 @@ async function getVisits(forceFresh = false): Promise<VisitDataStore> {
 }
 
 async function saveVisits(visits: VisitDataStore, explicitToken?: string) {
-  // Chỉ lưu vào Redis + data/wedding-visits.json để tránh ghi đè src/data/defaultVisits.ts liên tục gây xung đột Git
   await writeJSON(
     'wedding-visits',
     visits,
     explicitToken,
     'Cập nhật thống kê lượt truy cập website [skip ci]'
+  );
+
+  const tsCode = `import { VisitDataStore } from '../types/wedding';\n\nexport const defaultWeddingVisits: VisitDataStore = ${JSON.stringify(visits, null, 2)};\n`;
+  await writeSourceFile(
+    'src/data/defaultVisits.ts',
+    tsCode,
+    'Cập nhật thống kê lượt truy cập vào source code [skip ci]',
+    explicitToken
   );
 }
 

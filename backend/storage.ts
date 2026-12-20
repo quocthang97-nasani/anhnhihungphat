@@ -37,7 +37,16 @@ export const TMP_AUDIO_DIR = path.resolve('/tmp', 'wedding-audio');
 
 // GitHub auto-sync (nếu cung cấp GITHUB_TOKEN trên Vercel Environment Variables)
 export const githubToken = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
-export const githubRepo = process.env.GITHUB_REPO || 'xlbotf01-dotcom/HUNGPHAT-ANHNHI';
+function normalizeGitHubRepo(raw: string): string {
+  return raw
+    .trim()
+    .replace(/^https?:\/\/github\.com\//i, '')
+    .replace(/\.git$/i, '')
+    .replace(/^\/+|\/+$/g, '');
+}
+export const githubRepo = normalizeGitHubRepo(
+  process.env.GITHUB_REPO || 'quocthang97-nasani/anhnhihungphat'
+);
 
 export const storageInfo = {
   isVercel,
