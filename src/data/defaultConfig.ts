@@ -2,7 +2,7 @@ import { WeddingConfig } from '../types/wedding';
 
 export const defaultWeddingConfig: WeddingConfig = {
   "couple": {
-    "ceremonyType": "vu_quy",
+    "ceremonyType": "dinh_hon",
     "groomDisplayName": "Hùng Phát",
     "brideDisplayName": "Anh Nhi",
     "groomFullName": "Văn Hùng Phát",
@@ -14,7 +14,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   "cover": {
     "enabled": true,
     "topFlapLabel": "✦ WEDDING INVITATION ✦",
-    "invitationLabel": "Thiệp mời lễ vu quy",
+    "invitationLabel": "Thiệp mời lễ đính hôn",
     "guestGreetingLabel": "Kính Mời",
     "guestGreeting": "QUÝ QUAN KHÁCH",
     "invitationMessage": "Đến dự buổi tiệc chung vui cùng gia đình",
@@ -26,7 +26,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   "hero": {
     "enabled": true,
     "toplineLabel": "SAVE THE DATE",
-    "ceremonyLabel": "Lễ vu quy",
+    "ceremonyLabel": "Lễ đính hôn",
     "sealText": "囍",
     "blessingQuote": "Hạnh phúc không nằm ở nơi ta đến, mà ở từng bước ta sánh vai bên nhau trên suốt chặng đường.",
     "floralImageUrl": "/assets/floral-sprig-BhEAsx2y.png",
@@ -243,7 +243,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   "seo": {
     "pageTitle": "Hùng Phát & Anh Nhi · Thiệp Cưới Online",
     "metaDescription": "Trân trọng kính mời bạn đến chung vui trong ngày cưới của Hùng Phát và Anh Nhi.",
-    "socialTitle": "Hùng Phát & Anh Nhi · Lễ Vu Quy",
+    "socialTitle": "Hùng Phát & Anh Nhi · Lễ Đính Hôn",
     "socialDescription": "Trân trọng kính mời bạn đến chung vui trong ngày cưới của Hùng Phát và Anh Nhi.",
     "socialImageUrl": "/assets/closing-couple-CGcgfp6q.jpg"
   }
