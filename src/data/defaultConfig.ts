@@ -114,7 +114,7 @@ export const defaultWeddingConfig: WeddingConfig = {
         "time": "10:45",
         "title": "Lễ thành hôn & Cắt bánh",
         "description": "Nghi thức thành hôn trang trọng, rót rượu giao bôi và chúc rượu hai họ",
-        "enabled": false
+        "enabled": true
       },
       {
         "id": "3",
