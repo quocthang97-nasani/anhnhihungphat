@@ -129,8 +129,8 @@ export const defaultWeddingConfig: WeddingConfig = {
     "enabled": true,
     "groomImageUrl": "/images/2-17722d72.jpg",
     "brideImageUrl": "/images/1797162122802-6663601161053474741-666360-bec22378.jpg",
-    "groomAlt": "Chú rể Văn Hùng Phát",
-    "brideAlt": "Cô dâu Nguyễn Huỳnh Anh Nhi",
+    "groomAlt": "Chú rể Phạm Văn Tuấn",
+    "brideAlt": "Cô dâu Phạm Thu Hà  ",
     "floralImageUrl": "/assets/floral-sprig-BhEAsx2y.png",
     "verse": "Hữu duyên nên nghĩa vợ chồng, trăm năm giữ trọn tấm lòng cùng nhau."
   },
