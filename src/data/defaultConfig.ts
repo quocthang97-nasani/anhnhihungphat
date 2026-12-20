@@ -160,7 +160,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "items": [
       {
         "id": "g1",
-        "url": "/images/1797162122804-6663601161053474741-666360-1b70f633.jpg",
+        "url": "/images/1797162122800-6663601161053474741-666360-7dd90b6b.jpg",
         "alt": "Khoảnh khắc ngọt ngào của Hùng Phát và Anh Nhi",
         "caption": "Những khoảnh khắc ngập tràn nụ cười",
         "enabled": true
