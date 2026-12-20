@@ -144,7 +144,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "directionsButtonText": "Mở Chỉ Đường Trên Google Maps",
     "directionsUrl": "https://maps.app.goo.gl/SJE9Vz8vw87z1xnj7",
     "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d568.3024387165298!2d107.37383280502632!3d10.91239655063114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31745500058d1199%3A0x5971dd6bed90b89d!2zRMOgbiBOaOG6oWMgTmd1eeG7hW4gUXVhbmc!5e0!3m2!1svi!2s!4v1797213536276!5m2!1svi!2s",
-    "couplePortraitUrl": "/images/story_wedding_prewedding_1793182916346.jpg"
+    "couplePortraitUrl": "/images/1797162122804-6663601161053474741-666360-3bca00e9.jpg"
   },
   "countdown": {
     "enabled": true,
