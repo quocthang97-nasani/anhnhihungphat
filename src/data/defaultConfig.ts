@@ -14,7 +14,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   "cover": {
     "enabled": true,
     "topFlapLabel": "✦ WEDDING INVITATION ✦",
-    "invitationLabel": "Thiệp mời lễ đính hôn",
+    "invitationLabel": "Thiệp Mời Lễ Tân Hôn",
     "guestGreetingLabel": "Kính Mời",
     "guestGreeting": "QUÝ QUAN KHÁCH",
     "invitationMessage": "Đến dự buổi tiệc chung vui cùng gia đình",
