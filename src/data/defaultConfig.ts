@@ -87,7 +87,7 @@ export const defaultWeddingConfig: WeddingConfig = {
       "Ông Phạm Đoàn Huấn",
       "Bà Lê Thị Hợp"
     ],
-    "brideAddress": "Thôn 2 (thôn 12 cũ)\nX.Eaô  - T.Đăk Lăk",
+    "brideAddress": "Thôn 2 (thôn 12 cũ)\nX.Ea Păl  - T.Đăk Lăk",
     "dividerText": "Trăm Năm Tình Viên Mãn",
     "ceremonyKicker": "Hôn Lễ Trọng Đại",
     "ceremonyTitle": "Lễ tân hôn",
