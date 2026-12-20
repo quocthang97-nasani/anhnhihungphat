@@ -216,7 +216,7 @@ export const defaultWeddingConfig: WeddingConfig = {
       "bankName": "MB BANK",
       "accountNumber": "1055473290",
       "accountHolder": "PHAM  VAN TUAN",
-      "qrImageUrl": "/images/2aoborkmrezkatyhbisobdp0kfnzhr5dpcdrhf3a-72dfcccf.jpg"
+      "qrImageUrl": "/images/12-6a58e885.jpg"
     },
     "bride": {
       "enabled": false,
