@@ -64,7 +64,7 @@ export const defaultWeddingConfig: WeddingConfig = {
         "year": "",
         "title": "Chặng đường hôn nhân",
         "description": "Bước vào chặng đường hôn nhân ngập tràn hạnh phúc.",
-        "imageUrl": "/images/1797162122806-6663601161053474741-666360-f16f0b96.jpg"
+        "imageUrl": "/images/1797162122804-6663601161053474741-666360-6a6c8432.jpg"
       }
     ]
   },
