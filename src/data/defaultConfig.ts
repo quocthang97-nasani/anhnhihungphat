@@ -50,7 +50,7 @@ export const defaultWeddingConfig: WeddingConfig = {
         "year": "",
         "title": "Chung Một Mái Nhà",
         "description": "Trở thành bạn đời của nhau.",
-        "imageUrl": "/images/1797076349531-6321059199277782030-632105-6576c8b5.jpg"
+        "imageUrl": "/images/1797162122800-6663601161053474741-666360-60f1b547.jpg"
       },
       {
         "id": "ls-1797252540146",
