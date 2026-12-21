@@ -2,6 +2,13 @@ import { WeddingWish } from '../types/wedding';
 
 export const defaultWeddingWishes: WeddingWish[] = [
   {
+    "id": "wish-1797852146195-12uowg",
+    "senderName": "Bé Linh",
+    "message": "Chúc Anh và Chị trăm năm hạnh phúc",
+    "status": "approved",
+    "createdAt": "2026-12-21T11:22:26.195Z"
+  },
+  {
     "id": "wish-1793633524947-8122tt",
     "senderName": "Anh Hai",
     "message": "Chúc hai em hạnh phúc trăm năm!",
