@@ -213,7 +213,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "cardBadge": "Mừng Cưới Đôi Uyên Ương",
     "groom": {
       "enabled": true,
-      "bankName": "MB BANK",
+      "bankName": "VIETCOMBANK",
       "accountNumber": "1055473290",
       "accountHolder": "PHAM  VAN TUAN",
       "qrImageUrl": "/images/12-6a58e885.jpg"
