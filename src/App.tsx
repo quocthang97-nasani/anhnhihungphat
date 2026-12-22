@@ -13,6 +13,7 @@ import { BankingSection } from './components/BankingSection';
 import { WishesSection } from './components/WishesSection';
 import { ClosingSection } from './components/ClosingSection';
 import { MusicPlayer, MusicPlayerHandle } from './components/MusicPlayer';
+import { AutoScrollController } from './components/AutoScrollController';
 import { AdminLogin } from './admin/AdminLogin';
 import { AdminDashboard } from './admin/AdminDashboard';
 
@@ -259,6 +260,14 @@ export function App() {
     <div className="relative min-h-screen">
       {/* Background Music Player */}
       <MusicPlayer ref={musicPlayerRef} config={config} />
+
+      {/* Auto-scroll gently after opening the invitation; pauses on user touch/scroll */}
+      <AutoScrollController
+        active={isCoverOpen || !config.cover.enabled}
+        speedPxPerSec={42}
+        pauseDurationMs={4000}
+        initialDelayMs={1200}
+      />
 
       {/* Opening Invitation Card */}
       {config.cover.enabled && (
