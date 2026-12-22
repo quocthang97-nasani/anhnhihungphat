@@ -236,7 +236,7 @@ export const defaultWeddingConfig: WeddingConfig = {
   },
   "music": {
     "enabled": true,
-    "audioUrl": "/audio/mai-mai-ben-nhau.mp3",
+    "audioUrl": "/audio/dam-cuoi-nhu-mo-vuquan-remix-wcsmxwwv-248123c7.mp3",
     "volume": 0.6,
     "loop": true
   },
