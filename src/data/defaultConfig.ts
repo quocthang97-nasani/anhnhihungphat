@@ -6,7 +6,7 @@ export const defaultWeddingConfig: WeddingConfig = {
     "groomDisplayName": "Phạm Tuấn",
     "brideDisplayName": "Thu Hà",
     "groomFullName": "Phạm  Văn Tuấn",
-    "brideFullName": "Phạm Thu  Hà",
+    "brideFullName": "Phạm Thị Thu  Hà",
     "weddingDate": "2027-01-11",
     "weddingTime": "11:00",
     "timezone": "Asia/Ho_Chi_Minh"
