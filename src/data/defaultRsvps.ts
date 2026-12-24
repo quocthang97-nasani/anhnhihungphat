@@ -2,6 +2,17 @@ import { RSVPSubmission } from '../types/wedding';
 
 export const defaultWeddingRsvps: RSVPSubmission[] = [
   {
+    "id": "rsvp-1798083121457-saapfi",
+    "guestName": "Lực",
+    "phone": "0388933414",
+    "attending": "attending",
+    "guestCount": 1,
+    "side": "mutual",
+    "message": "Sớm sanh quý tử",
+    "dietary": "",
+    "createdAt": "2026-12-24T03:32:01.457Z"
+  },
+  {
     "id": "rsvp-1798026924264-2pvc21",
     "guestName": "Trần Huỳnh Như",
     "phone": "0917327526",
