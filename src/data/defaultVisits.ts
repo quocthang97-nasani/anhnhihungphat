@@ -22,8 +22,8 @@ export const defaultWeddingVisits: VisitDataStore = {
   },
   "recentVisits": [
     {
-      "id": "v-1798300712011-6f7x",
-      "timestamp": "2026-12-26T15:58:31.839Z",
+      "id": "v-1798300712080-os1m",
+      "timestamp": "2026-12-26T15:58:31.950Z",
       "date": "2026-12-26",
       "month": "2026-12",
       "year": "2026",
