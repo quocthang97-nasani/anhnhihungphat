@@ -1,7 +1,7 @@
 import { VisitDataStore } from '../types/wedding';
 
 export const defaultWeddingVisits: VisitDataStore = {
-  "totalVisits": 756,
+  "totalVisits": 757,
   "byDate": {
     "2026-12-13": 1,
     "2026-12-14": 47,
@@ -16,18 +16,27 @@ export const defaultWeddingVisits: VisitDataStore = {
     "2026-12-27": 46,
     "2026-12-28": 47,
     "2026-12-29": 14,
-    "2026-12-30": 17
+    "2026-12-30": 18
   },
   "byMonth": {
-    "2026-12": 756
+    "2026-12": 757
   },
   "byYear": {
-    "2026": 756
+    "2026": 757
   },
   "recentVisits": [
     {
-      "id": "v-1798635287131-zfb9",
-      "timestamp": "2026-12-30T12:54:46.915Z",
+      "id": "v-1798635307698-ecfl",
+      "timestamp": "2026-12-30T12:55:07.540Z",
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "year": "2026",
+      "page": "/",
+      "device": "desktop"
+    },
+    {
+      "id": "v-1798635287081-jljk",
+      "timestamp": "2026-12-30T12:54:46.927Z",
       "date": "2026-12-30",
       "month": "2026-12",
       "year": "2026",
@@ -460,15 +469,6 @@ export const defaultWeddingVisits: VisitDataStore = {
     {
       "id": "v-1798442187297-tg8t",
       "timestamp": "2026-12-28T07:16:27.167Z",
-      "date": "2026-12-28",
-      "month": "2026-12",
-      "year": "2026",
-      "page": "/",
-      "device": "desktop"
-    },
-    {
-      "id": "v-1798442167131-xiav",
-      "timestamp": "2026-12-28T07:16:06.891Z",
       "date": "2026-12-28",
       "month": "2026-12",
       "year": "2026",
