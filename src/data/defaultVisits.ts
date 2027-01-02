@@ -1,7 +1,7 @@
 import { VisitDataStore } from '../types/wedding';
 
 export const defaultWeddingVisits: VisitDataStore = {
-  "totalVisits": 904,
+  "totalVisits": 905,
   "byDate": {
     "2026-12-13": 1,
     "2026-12-14": 47,
@@ -19,17 +19,26 @@ export const defaultWeddingVisits: VisitDataStore = {
     "2026-12-30": 38,
     "2026-12-31": 44,
     "2027-01-01": 42,
-    "2027-01-02": 41
+    "2027-01-02": 42
   },
   "byMonth": {
     "2026-12": 821,
-    "2027-01": 83
+    "2027-01": 84
   },
   "byYear": {
     "2026": 821,
-    "2027": 83
+    "2027": 84
   },
   "recentVisits": [
+    {
+      "id": "v-1798892967609-2guo",
+      "timestamp": "2027-01-02T12:29:27.387Z",
+      "date": "2027-01-02",
+      "month": "2027-01",
+      "year": "2027",
+      "page": "/",
+      "device": "mobile"
+    },
     {
       "id": "v-1798892868196-s4zb",
       "timestamp": "2027-01-02T12:27:47.984Z",
@@ -470,15 +479,6 @@ export const defaultWeddingVisits: VisitDataStore = {
       "year": "2027",
       "page": "/",
       "device": "mobile"
-    },
-    {
-      "id": "v-1798795153872-ca43",
-      "timestamp": "2027-01-01T09:19:13.664Z",
-      "date": "2027-01-01",
-      "month": "2027-01",
-      "year": "2027",
-      "page": "/",
-      "device": "desktop"
     }
   ]
 };
